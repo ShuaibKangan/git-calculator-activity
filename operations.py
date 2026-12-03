@@ -114,6 +114,7 @@ def power(base, exponent):
     """
     raise NotImplementedError("power() is broken - fix me!")
 
+## this is the power stuff that im doing - la di da
 
 # ---------------------------------------------------------------------------
 # 7. FACTORIAL
