@@ -95,6 +95,8 @@ def square(x):
     """
     raise NotImplementedError("square() is broken - fix me!")
 
+   ## hello nicolette is just blah blah blahh atm
+
 
 # ---------------------------------------------------------------------------
 # 6. POWER OF
