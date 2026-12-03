@@ -28,7 +28,8 @@ def add(a, b):
         add(-1, 1)   -> 0
         add(2.5, 0.5) -> 3.0
     """
-    raise NotImplementedError("add() is broken - fix me!")
+    # raise NotImplementedError("add() is broken - fix me!")
+    return a + b
 
 
 # ---------------------------------------------------------------------------
@@ -43,7 +44,8 @@ def subtract(a, b):
         subtract(4, 10) -> -6
         subtract(5.5, 0.5) -> 5.0
     """
-    raise NotImplementedError("subtract() is broken - fix me!")
+    # raise NotImplementedError("subtract() is broken - fix me!")
+    return a - b
 
 
 # ---------------------------------------------------------------------------
