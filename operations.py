@@ -52,6 +52,7 @@ def subtract(a, b):
 # 3. MULTIPLICATION
 # ---------------------------------------------------------------------------
 def multiply(a, b):
+    return a * b
     """
     Return a multiplied by b.
 
@@ -60,13 +61,14 @@ def multiply(a, b):
         multiply(-2, 5)  -> -10
         multiply(7, 0)   -> 0
     """
-    raise NotImplementedError("multiply() is broken - fix me!")
-
-
+   
 # ---------------------------------------------------------------------------
 # 4. DIVISION
 # ---------------------------------------------------------------------------
 def divide(a, b):
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
+    return a / b
     """
     Return a divided by b.
 
@@ -78,7 +80,6 @@ def divide(a, b):
         divide(7, 2)  -> 3.5
         divide(5, 0)  -> raises ValueError
     """
-    raise NotImplementedError("divide() is broken - fix me!")
 
 
 # ---------------------------------------------------------------------------
